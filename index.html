@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            padding:10px;
+            margin: auto;
+            font-size: medium;
+        }
+        h1{
+            color: green;
+            margin-bottom: 20px;
+        }
+        h2{
+            color: darkblue;
+            margin-bottom: 20px;
+        }
+        .model-container{display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px
+        }
+        .model{
+             width: 600px;
+    text-align: center;
+    background-color: #fff3e0;
+}
+.model img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+        
+        .dark-container{
+            box-shadow: 10px;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+        .dark-light{
+            background-color: #f8fafc;
+        }
+        .dark-gray{
+            background-color: #e2e8f0;
+        }
+        .instrument-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.instrument {
+    width: 300px;
+    text-align: center;
+    background-color: #fff3e0;
+}
+
+.instrument img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.projection-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.projection{
+    width: 300px;
+    text-align: center;
+    background-color: #fff3e0;
+}
+.projection img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.drawing-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.drawing{
+    width: 600px;
+    text-align: center;
+    background-color: #fff3e0
+}
+.drawing img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.isometric-container {
+     display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.isometric {
+ width: 500px;
+    text-align: center;
+    background-color: #fff3e0;
+}
+.isometric img{
+  width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.graphics{
+   text-align: center;
+    background-color:#e2e8f0 ;
+    color: beige;
+     object-fit: cover;
+    border-radius: 8px; 
+}
+.two{
+    text-align: center;
+    background-color: #e2e8f0;
+     object-fit: cover;
+    border-radius: 8px; 
+    color: beige;
+}
+.three{
+    text-align: center;
+    background-color:#f8fafc ;
+     object-fit: cover;
+    border-radius: 8px; 
+    color: beige;
+}
+table{
+    border:1px black;
+    border-collapse: collapse;
+}
+th,td { border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+th{
+    background-color: bisque;
+}
+.footer{ background-color: darkblue;
+    color: beige;
+}
+nav { background-color: rgb(27, 10, 68);
+                    padding: 10px;
+                    text-align: center;
+                    display: flex;
+                    flex-wrap: wrap;
+                     justify-content: center;
+                     gap: 20px;
+                
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+nav a:hover {
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 6px;}
+    footer{
+        background-color: darkblue;
+        color: beige;
+        padding: 10px;
+        text-align: center;
+        margin-bottom: 8px;
+    }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#intro">introduction</a>
+        <a href="#importance">Graphics-importance</a>
+        <a href="#instruments">drawing-instruments</a>
+        <a href="#lines">lines-type</a>
+        <a href="#orthographic">orthographic-projection</a>
+        <a href="#angle">First-angle v/s Third-angle</a>
+        <a href="#isometrics">Isometric-projection</a>
+        <a href="#projections">projection of points,lines and surface</a>
+        <a href="#solid">projection of solids</a>
+        <a href="#section"> Section of solids</a>
+        <a href="#devlopment">Devloment of surfaces</a>
+        <a href="#curves">Enginerring-curves</a>
+        <a href="#cad">CAD</a>
+        <a href="#application">Application</a>
+        <a href="#conclusion">Conclusion</a>
+    </nav>
+    <header>
+        <h1>Engineering Graphics: Fundamentals and Applications in Modern Engineering</h1>
+        <p>Visualizing Ideas into Technical Reality</p>
+    </header>
+    <main>
+        <section class ="container">
+<section class="dark-light">
+    <div>
+    <h2 id="intro">introduction</h2>
+    <p>Engineering Graphics is a fundamental branch of engineering that focuses on the graphical representation of technical concepts, designs, and structures. It serves as a universal language for engineers, enabling them to communicate ideas clearly and accurately through drawings, diagrams, and visual models. From simple sketches to complex industrial blueprints, engineering graphics plays a crucial role in transforming imagination into practical solutions.</p>
+    <p>The subject involves the study of drawing principles, projection techniques, dimensioning standards, and visualization methods that help engineers understand the shape, size, and structure of objects before they are manufactured. It develops spatial thinking, creativity, and analytical skills, which are essential for problem-solving in engineering disciplines such as mechanical, civil, electrical, and architecture.</p>
+    <p>In modern engineering practice, engineering graphics extends beyond manual drawing techniques to include computer-aided design (CAD) software, which allows engineers to create precise digital models and simulations. These tools improve efficiency, accuracy, and collaboration in industrial and research environments.</p>
+    <p>Overall, engineering graphics forms the foundation for design, manufacturing, and innovation by bridging the gap between conceptual ideas and real-world applications. It is an essential skill for every engineering student and professional, contributing significantly to technological advancement and industrial development.</p>
+    </div>
+    <section id="images">
+        <div class="drawing-container">
+            <h3>image:</h3>
+            <section class="drawing">
+                <h4>Orthographic image</h4>
+             <img src="https://cdn.britannica.com/73/131973-050-748BD531/drawing-projections-isometric-projection.jpg" alt="orthographic image">
+            </section>
+            <section class="drawing">
+                <h4>3D model in solidworks</h4>
+                <img src="https://i.pinimg.com/736x/76/78/b9/7678b94310e681a323f93e326107faf8.jpg" alt="2D and 3D CAD drawing">
+            </section>
+        </div>
+    </section>
+    <div>
+        <video src="graphics1.mp4"controls></video>
+    </div>
+</section>
+<section class="dark-gray">
+    <div>
+        <h2 id="importance">Importance of Engineering Graphics in Engineering and Design</h2>
+        <p>Engineering Graphics plays a vital role in the field of engineering as it serves as the foundation for visual communication of technical ideas. It enables engineers, designers, and manufacturers to clearly represent objects, structures, and systems before they are physically created. Through graphical representation, complex engineering concepts become easier to understand, analyze, and implement.</p>
+        <p>One of the major advantages of engineering graphics is its ability to develop spatial visualization skills. Engineers must interpret two-dimensional drawings and imagine three-dimensional objects, which is essential in mechanical design, civil construction, architecture, and product development. This skill helps in minimizing errors during manufacturing and improves accuracy in engineering projects.</p>
+        <p>Engineering Graphics also supports innovation and creativity by allowing designers to experiment with multiple design possibilities before final production. With the integration of modern computer-aided design (CAD) tools, engineers can create detailed models, perform simulations, and optimize designs efficiently. These advancements enhance productivity and reduce development costs in industries.</p>
+        <p>Furthermore, engineering graphics ensures standardization in technical communication. Engineers across different countries and industries follow common drawing standards and symbols, making collaboration easier in global.</p>
+    </div>
+     <h3>Image:</h3>
+    <div class="graphics">
+        <h4>graphics designing:</h4>
+        <img src="https://www.engineersupply.com/Images/Categories/Content/your-drafting-table-buying-guide-1.jpg"width="600px"height="500px">
+    </div>
+</section>
+<section class="dark-light">
+    <div>
+        <h2 id="instruments">Basic Drawing Instruments in Engineering Graphics</h2>
+        <p>Engineering graphics requires precision and accuracy, which can only be achieved with the help of proper drawing instruments. These tools assist engineers and students in creating neat, proportional, and standardized technical drawings. Each instrument has a specific purpose and contributes to the overall quality of the drawing.</p>
+        <p>One of the most commonly used instruments is the drawing board, which provides a smooth and flat surface for preparing drawings. It ensures stability while drawing lines and shapes. The T-square is another essential tool used to draw horizontal lines and to support set squares for creating vertical or inclined lines.</p>
+        <p>Set squares are triangular instruments used to draw specific angles such as 30°, 45°, 60°, and 90°. Engineers also use compasses to draw circles and arcs with precision, while dividers help in transferring measurements from one part of the drawing to another. Protractors are used to measure and construct angles accurately.</p>
+        <p>Pencils play a crucial role in engineering graphics, and different grades such as H, 2H, and HB are used depending on the requirement of line thickness and darkness. Erasers and erasing shields help in correcting mistakes without disturbing nearby drawing lines.</p>
+        <p>Pencils play a crucial role in engineering graphics, and different grades such as H, 2H, and HB are used depending on the requirement of line thickness and darkness. Erasers and erasing shields help in correcting mistakes without disturbing nearby drawing lines.</p>
+
+<section id="components">
+    <h3>Images:</h3>
+    <div class="instrument-container">
+        <section class="instrument">
+            <b>Drawing board</b>
+            <img src="https://isomarsshop.in/cdn/shop/files/DBA-Beachwood-Texture-A.jpg?v=1766222581&width=1500" alt="image of drawing board">
+        </section>
+         <section class="instrument">
+            <b>T-square</b>
+            <img src="https://ed.iti.directory/sites/ed.iti.directory/files/gallery/%E2%80%98T%E2%80%99-Square_0.jpg" alt="image of T-square">
+            </section>
+              <section class="instrument">
+            <b>Set squares</b>
+            <img src="https://isomarsshop.in/cdn/shop/products/Square-Combo.jpg?v=1689326455&width=1500" alt="image of Set squares">
+            </section>
+             <section class="instrument">
+            <b> Compass</b>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv1_8pPUOP76VzPuAnOlkx_sZfbfCsr-bVGA&s" alt="image of Compass">
+            </section>
+            <section class="instrument">
+            <b>Divider</b>
+            <img src="https://lh3.googleusercontent.com/proxy/2Uyd7iAQJXKMfhYv5VcIVZNqW-mBLuspTKWXLE1Zz9D1Vc3Ks4rM2LUWnMK5osEGCzVxSrChf79HK8N2aXwEOjlEvTTuCwaOq9sAfP8SJvXey4-NWk3yEK2lZ6UEWYhoxph9hz_7BByPc6x06TqD2nCCCQ" alt="image of divider">
+            </section>
+          <section class="instrument">
+            <b> protactor</b>
+            <img src="https://ed.iti.directory/sites/ed.iti.directory/files/2021-01/Protractor%202.jpg" alt="image of protactor">
+            </section>
+            <section class="instrument">
+            <b> pencil</b>
+            <img src="https://5.imimg.com/data5/SELLER/Default/2020/10/PU/RZ/RU/34335897/engineering-drawing-pencils.jpg" alt="image of pencil">
+            </section>
+    </div>
+</section>
+<section class="dark-light">
+    <div>
+        <h2 id="lines">Types of Lines Used in Engineering Drawing</h2>
+        <p>In engineering graphics, different types of lines are used to represent various features of an object clearly and accurately. These lines follow standardized conventions so that engineers across different fields can interpret drawings without confusion. Understanding the purpose of each type of line is essential for creating and reading technical drawings effectively.</p>
+        <p>The most commonly used line is the object line, also known as the visible line. It is drawn as a thick continuous line and represents the visible edges of an object. Hidden lines are drawn using short dashed lines and indicate edges or features that are not directly visible from the chosen view.</p>
+        <p>Center lines are thin lines made of alternating long and short dashes, used to represent the axis or center of circular and symmetrical objects. Dimension lines are thin continuous lines with arrowheads at both ends, used to indicate measurements such as length, width, and height. Extension lines help show the boundaries where dimensions apply.</p>
+        <p>Another important type is the section line, which consists of thin parallel lines drawn at an angle, usually 45 degrees, to indicate surfaces that have been cut in a sectional view. Leader lines are thin lines used to connect notes, symbols, or dimensions to specific features of a drawing.</p>
+        <p>Another important type is the section line, which consists of thin parallel lines drawn at an angle, usually 45 degrees, to indicate surfaces that have been cut in a sectional view. Leader lines are thin lines used to connect notes, symbols, or dimensions to specific features of a drawing.</p>
+    </div>
+
+<table style="background-color: bisque;color: black;width: 100%;">
+    <tr>
+<th>Line Type</th>
+<th>Appearance</th>
+<th>Purpose</th>
+    </tr>
+    <tr>
+        <td>Object Line</td>
+        <td>Thick continous line</td>
+        <td>Shows visible edges and outlines of an object</td>
+    </tr>
+    <tr>
+        <td>Hidden line</td>
+        <td>Short dashed line</td>
+        <td>shows edges that are not visible from the outside</td>
+    </tr>
+    <tr>
+        <td>Center line</td>
+        <td>Long dash and short dash pattern</td>
+        <td>Shows center of circles,arcs,and symmetry</td>
+    </tr>
+    <tr>
+        <td>Dimension line</td>
+        <td>Thin continous line</td>
+        <td>Extends from object to show dimension limits</td>
+    </tr>
+    <tr>
+        <td>Extension line</td>
+        <td>Thin continous line</td>
+        <td>Extends from object to show dimension limits</td>
+    </tr>
+    <tr>
+        <td>Section line</td>
+        <td>Thin diagonal parallel lines</td>
+        <td>Shows cut surface in sectional view</td>
+    </tr>
+    <tr>
+        <td>Leader line</td>
+        <td>Thin line with arrow or dot</td>
+        <td>Points to notes,symbols or details</td>
+    </tr>
+</table>
+</section>
+<section class="dark-gray">
+    <h2 id="orthographic">Orthographic Projection in Engineering Graphic</h2>
+ <div>
+    <p>Orthographic projection is a method used in engineering graphics to represent three-dimensional objects on two-dimensional planes by projecting views perpendicular to the reference planes. It allows engineers to describe the exact shape and size of an object using multiple views from different directions. This method provides clear and accurate information required for manufacturing and construction.</p>
+    <p>In orthographic projection, an object is imagined to be placed inside a transparent box, and its views are projected onto the surfaces of the box. The most commonly used views are the front view, top view, and side view. Each view shows specific dimensions of the object, such as height, width, and depth. By combining these views, a complete understanding of the object can be obtained.</p>
+    <p>Orthographic projection follows standardized rules so that drawings can be interpreted universally across different industries and countries. It is widely used in mechanical engineering, civil engineering, architecture, and product design to communicate technical details accurately.</p>
+    <p>This method forms the foundation of engineering drawing because it converts complex three-dimensional shapes into precise two-dimensional representations that are easy to analyze and reproduce.</p>
+ </div>  
+ <table style="background-color: bisque; width: auto;">
+    <tr>
+        <th>View</th>
+        <th>Dimensions Shown</th>
+    </tr>
+    <tr>
+        <td>Front view</td>
+        <td>Shows height and width of the object</td>
+    </tr>
+    <tr>
+        <td>Top View</td>
+        <td>Shows width and depth of the object</td>
+    </tr>
+    <tr>
+        <td>Side view</td>
+        <td>Shows height and depth of the object</td>
+    </tr>
+ </table> 
+ <div class="two">
+    <h3>2D vs 3D</h3>
+    <img src="https://proleantech.com/wp-content/uploads/2023/07/2D-vs-3D-Drawings-in-Manufacturing-A-Comprehensive-Comparison.png"width="500px"alt="orthographic">
+ </div>
+</section>
+<section>
+    <h2 id="angle">First Angle Projection and Third Angle Projection</h2>
+    <p>In engineering graphics, orthographic projections are represented using two standard systems known as First Angle Projection and Third Angle Projection. These projection methods differ in the relative positions of the object, observer, and projection planes. Understanding these systems is essential for correctly interpreting engineering drawings used in different countries and industries.</p>
+    <p>In First Angle Projection, the object is placed between the observer and the projection plane. As a result, the views are arranged opposite to their actual positions. For example, the top view is drawn below the front view, and the right-side view is placed on the left side of the front view. This method is widely used in India, Europe, and many other countries.</p>
+    <p>In Third Angle Projection, the projection plane is placed between the observer and the object. Therefore, the views are arranged in the same relative position as seen by the observer. The top view is placed above the front view, and the right-side view is placed on the right side. This method is commonly used in the United States and Canada.</p>
+    <p>Both projection systems use standard symbols to indicate which method is followed in a drawing. Engineers must identify the projection system before reading drawings to avoid errors in manufacturing or construction.</p>
+    <table title="Difference between fiest Angle and Third angle projection" style="background-color: bisque; width: auto;">
+        <tr>
+            <th>Parameter</th>
+            <th>First Angle Projection</th>
+            <th>Third Angle Projection</th>
+        </tr>
+        <tr>
+            <td>Object position</td>
+            <td>Object between observer and plane</td>
+            <td>Plane between observer and object</td>
+            </tr>
+            <td>View Placement</td>
+            <td>Views Placed opposite side</td>
+            <td>Views placed same side</td>
+        </tr>
+        <tr>
+            <td>Top view position</td>
+            <td>Below front view </td>
+            <td>Above front view</td>
+        </tr>
+        <tr>
+            <td>Side view Position</td>
+            <td>Opposite</td>
+            <td>Same side Usage Region</td>
+        </tr>
+    </table>
+    <div class="three">
+        <h3>First angle v/s Third angle</h3>
+        <img src="https://i.ytimg.com/vi/mcxUTNkSyp4/sddefault.jpg" alt="First angle v/s Third angle">
+    </div>
+</section>
+<section class="dark-gray">
+    <div>
+        <h2 id="isometrics">Isometric Projection in Engineering Graphics</h1>
+            <p>Isometric projection is a method used in engineering graphics to represent three-dimensional objects on a two-dimensional surface while maintaining the proportions of length, width, and height. Unlike orthographic projection, which uses multiple views, isometric projection allows the entire object to be visualized in a single drawing. This makes it easier to understand the overall shape and structure of an object.</p>
+            <p>In isometric projection, the three principal axes are equally inclined to the plane of projection, typically at 120 degrees to each other. The edges of the object are drawn along these axes, creating a three-dimensional appearance. Measurements along each axis are taken using the same scale, which helps maintain proportional accuracy in the drawing.</p>
+            <p>Isometric drawings are widely used in engineering, architecture, and product design because they provide a clear and realistic view of objects. They help engineers communicate design ideas effectively and allow viewers to visualize how different parts of a system fit together. Although modern computer-aided design tools can generate 3D models easily, understanding manual isometric projection remains important for developing spatial visualization skills.</p>
+       <h3>Icharacterstics of isometric projection:</h3>
+       <ul>
+        <li>Three axes are inclined at 120° to each other</li>
+        <li>All dimensions are measured equally along axes</li>
+        <li>Object appears three-dimensional</li>
+        <li>Only one view is needed to represent the object</li>
+       </ul>
+    </div>
+    <table style="background-color: bisque;width: auto;">
+        <tr>
+            <th>Parameter</th>
+            <th>Content</th>
+        </tr>
+        <tr>
+            <td>Definition</td>
+            <td>A method of repersenting a three-dimensional plane using equal scale along three axes</td>
+        </tr>
+        <tr>
+            <td>Number of views Required </td>
+            <td>Only one view is sufficient to repersent the object</td>
+        </tr>
+        <tr>
+            <td>Axes angle</td>
+            <td>The three principal axes are inclined at 120* to each other</td>
+        </tr>
+        <tr>
+            <td>Dimensions</td>
+            <td>Length,width and height are measured using the same scale along all axes</td>
+        </tr>
+        <tr>
+            <td>Purpose</td>
+            <td>Helps in visualizing the shape and structure of objects clearly in a single view </td>
+        </tr>
+        <tr>
+            <td>Applications</td>
+            <td>Used in enginerring design, architecture, mechanichal components, and products visualization</td>
+        </tr>
+    </table>
+    <section id="diagram">
+        <h3>Images:</h3>
+        <div class="isometric-container">
+            <section class="isometric">
+                <h3>isometric cube diagram</h3>
+                <img src="https://lh5.googleusercontent.com/proxy/VmIhw4m8B4-u7F8bIPoY4mADRxcvKpWRA2KwdGIon8m0AHD9z28GvXHb5F-d4_oUDlSr1V1S8b-AlKvfag_LCPqCVqo" alt="isometric cube diGRm">
+            </section>
+            <section class="isometric">
+                <h3>isometric axes</h3>
+                <img src="https://image3.slideserve.com/5498132/three-methods-of-using-isometric-axes-l.jpg"alt="isometric axes">
+            </section>
+            <section class="isometric">
+                <h3>Isometric mechanichal object</h3>
+                <img src="https://www.researchgate.net/profile/Clifton-Johnston-2/publication/277110385/figure/fig3/AS:294575420788736@1447243661029/student-drawing-isometric-piston_Q320.jpg"alt="image of isometric mechanichal object">
+            </section>
+        </div>
+    </section>
+</section>
+<section class="dark-light">
+    <div>
+    <h2 id="projection">Projection of Points,Lines and Planes</h2>
+    <p>In engineering graphics, the projection of points, lines, and planes forms the foundation for representing three-dimensional objects on two-dimensional surfaces. Understanding how basic geometric elements behave in relation to reference planes helps engineers accurately interpret and construct technical drawings.</p>
+    <p>A point is the simplest geometric element and represents a specific location in space. When projected onto reference planes such as the horizontal plane (HP) and vertical plane (VP), a point produces views that help determine its exact position relative to these planes.</p>
+    <p>A line is defined by connecting two points and may have different orientations with respect to the reference planes. Lines can be parallel, perpendicular, or inclined to the horizontal and vertical planes. Studying line projections helps engineers determine the true length, inclination, and position of objects.</p>
+    <p>A plane is a flat surface that extends infinitely in all directions. In engineering drawing, planes are represented by shapes such as triangles, squares, rectangles, or circles. The projection of planes helps in understanding surface orientation, inclination, and visibility of different parts of objects.</p>
+    <p>The study of projections of points, lines, and planes develops spatial visualization skills and prepares students for more complex topics such as projection of solids and sections of solids.</p>
+    </div>
+    <table style="background-color: bisque;">
+        <tr>
+            <th>Element</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>Point</td>
+            <td> A point represents an exact location in space and has no length, width, or height. It is the basic unit in engineering graphics used to define positions relative to reference planes.</td>
+        </tr>
+         <tr>
+            <td>Line</td>
+            <td> A line is formed by joining two points and has length but no thickness. It may be parallel, perpendicular, or inclined to the horizontal plane (HP) and vertical plane (VP).</td>
+        </tr>
+         <tr>
+            <td>Plane</td>
+            <td> A plane is a flat two-dimensional surface that has length and width but no thickness. It is represented by shapes such as triangles, rectangles, squares, or circles in engineering drawing.</td>
+        </tr>
+         <tr>
+            <td> Horizontal Plane (HP)</td>
+            <td>The horizontal plane is the reference plane used to represent the top view of an object. It is assumed to be below the observer and parallel to the ground.</td>
+        </tr>
+         <tr>
+            <td> Vertical Plane (VP)</td>
+            <td>The vertical plane is the reference plane used to represent the front view of an object. It is assumed to be perpendicular to the horizontal plane.</td>
+        </tr>
+         <tr>
+            <td> Projection</td>
+            <td>Projection is the process of transferring the image of an object onto a reference plane using straight lines called projectors</td>
+        </tr>
+    </table>
+    <section id="projections">
+    <h3>Images:</h3>
+    <div class="projection-container">
+        <section class="projection">
+            <b>Projection of point</b>
+            <img src="https://i.pinimg.com/736x/5f/fb/83/5ffb83650caed574ec58a28c3cb66c44.jpg"width="400px"height="400px"alt="image of projection of point">
+        </section>
+         <section class="projection">
+            <b>Projection of line</b>
+            <img src="https://i.ytimg.com/vi/mStD1NN42tE/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLD4KD5QgEBe0ELPKhQZkOfm4BzM0Q"width="400px"height="400px" alt="image of projection of line">
+            </section>
+              <section class="projection">
+            <b>Projection of plane</b>
+            <img src="https://www.mcgill.ca/engineeringdesign/files/engineeringdesign/styles/wysiwyg_extra_large/public/axonometric_project.jpg?itok=Rcl8mIJN"width="400px"height="300px" alt="image of projection of plane">
+            </section>
+            </div>
+            </section>
+<section class="dark-gray">
+    <h2 id="solid">Projection of Solids in Engineering Graphics</h2>
+    <p>Projection of solids is an important concept in engineering graphics that involves representing three-dimensional solid objects on two-dimensional reference planes such as the horizontal plane (HP) and vertical plane (VP). This topic helps engineers understand the shape, orientation, and position of objects when viewed from different directions.</p>
+    <p>Solids are three-dimensional objects that have length, width, and height. Common engineering solids include prisms, pyramids, cylinders, cones, and spheres. The projection of these solids depends on their orientation with respect to the reference planes. A solid may be placed resting on the horizontal plane, inclined to the horizontal plane, inclined to the vertical plane, or inclined to both planes.</p>
+    <p>The process of projecting solids involves drawing the front view and top view based on the position of the solid relative to HP and VP. Engineers use these projections to visualize how objects appear from different directions and to determine dimensions accurately. Understanding projection of solids is essential for design, manufacturing, and construction processes.</p>
+    <p>This topic also improves spatial visualization skills, allowing engineers to imagine complex three-dimensional shapes from two-dimensional drawings. It forms the basis for advanced topics such as sections of solids and development of surfaces.</p>
+</section>
+<table style="background-color: bisque;">
+    <tr>
+        <th>Solid type</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>Prism</td>
+        <td>Solid with two identical polygon bases and rectangular faces</td>
+    </tr>
+    <tr>
+        <td>Pyramid</td>
+        <td>Solid with polygon base and triangular base and triangular faces metting a lot</td>
+    </tr>
+    <tr>
+        <td>Cylinder</td>
+        <td>Solid with circular base and curved surface</td>
+    </tr>
+    <tr>
+        <td>Cone</td>
+        <td>Solid with circular base and curved sueface</tb>td>
+    </tr>
+    <tr>
+        <td>Sphere</td>
+        <td>Solid with perfectly round surface</td>
+    </tr>
+</table>
+<div style="background-color: bisque; border-radius: 1px bisque; text-align: center;">
+    <h4>Solid enginerring drawing</h4>
+    <img src="https://image.slidesharecdn.com/ljgy0f4fto18jwcjdxct-signature-7aae4b283db858d97fbdaddbd5a0fd0686c9ebe550d122524f9ed8ac5a00142e-poli-170503143618/75/Projection-of-solids-ENGINEERING-DRAWING-GRAPHICS-1-2048.jpg"width="100%" alt="image of dolid enginerring drawing">
+</div>
+   </section>
+   <section class="dark-gray">
+<h2 id="section">Sections of Solids in Engineering Graphics</h2>
+<p>Sections of solids is an important topic in engineering graphics that involves cutting a three-dimensional solid with an imaginary plane to reveal its internal features. This method helps engineers understand the interior structure of objects that cannot be clearly seen from external views alone. Sectional views are widely used in mechanical design, manufacturing, and construction drawings.</p>
+<p>When a solid is cut by a section plane, the portion of the object between the observer and the cutting plane is assumed to be removed. The exposed surface created by the cut is then represented using section lines, which are thin lines drawn at a specific angle, usually 45 degrees. These lines indicate the material that has been cut and help differentiate between solid and hollow regions.</p>
+<p>Different types of section planes can be used depending on the requirement, such as planes parallel to the horizontal plane (HP), parallel to the vertical plane (VP), or inclined to both planes. The shape obtained after cutting a solid is called the sectional shape, which varies based on the type of solid and the angle of the cutting plane.</p>
+<p>Understanding sections of solids improves visualization skills and helps engineers analyze internal details accurately. It also prepares students for advanced topics like development of surfaces and manufacturing processes.</p>
+<h3>Types of section planes:</h3>
+<table style="background-color: bisque;">
+    <tr>
+        <th>Section plane type</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>Parallel to HP</td>
+        <td>Cutting plane parallel to horizontal plane</td>
+    </tr>
+    <tr>
+        <td>Parallel to VP</td>
+        <td>Cutting plane parallel to vertical plane</td>
+    </tr>
+    <tr>
+        <td>Inclined to HP</td>
+        <td>Cutting plane inclined to horiontal plane</td>
+    </tr>
+    <tr>
+        <td>Inclined to VP</td>
+        <td>Cutting plane inclined to vertical plane</td>
+    </tr>
+</table>
+<div style="background-color: bisque;border-radius: 8px bisque; text-align: center;">
+    <h3>Image of Section of Solids:</h3>
+    <img src="https://image.slidesharecdn.com/sectionofsolids1-120812053522-phpapp01/75/Section-of-solids-4-2048.jpg" width="100%"alt="image of section of solid enginerring drawing">
+</div>
+   </section>
+   <section class="dark-light">
+<h2 id="devlopment">Devlopment of surfaces in enginerring graphic</h2>
+<p>Development of surfaces is the process of unfolding or unrolling the surfaces of a three-dimensional object onto a two-dimensional plane. This technique helps engineers determine the exact shape and size of material required to manufacture objects such as sheet metal components, containers, ducts, and packaging structures.</p>
+<p>When a solid object is cut along certain edges and laid flat without distortion, the resulting shape is called the development of that solid. Understanding this concept is important in industries where materials are shaped from flat sheets into three-dimensional forms. Common solids used for development include prisms, pyramids, cylinders, and cones.</p>
+<p>Different methods are used to develop surfaces depending on the type of solid. For example, parallel line development is used for prisms and cylinders, radial line development is used for pyramids and cones, and triangulation methods are used for complex shapes. These methods help engineers calculate accurate dimensions before manufacturing, reducing material waste and improving efficiency.</p>
+<p>The study of development of surfaces enhances spatial visualization skills and provides practical knowledge for engineering applications such as fabrication, product design, and industrial manufacturing.</p>
+<table style="background-color: bisque;">
+    <tr>
+        <th>Method</th>
+        <th>Used for</th>
+    </tr>
+    <tr>
+        <td>Parallel Line Method</td>
+        <td>Prisms and Cylindera</td>
+    </tr>
+    <tr>
+        <td>Radial and Line Method</td>
+        <td>Pyramids and Cones</td>
+    </tr>
+    <tr>
+        <td>Triangulation Method</td>
+        <td>Complex Shapes and Transition Pieces</td>
+    </tr>
+</table>
+<div style=" background-color:bisque; border-radius:  8px bisque; text-align: center;">
+    <h3>Image of devlopable surface:</h3>
+    <img src="https://image5.slideserve.com/9517999/developable-surfaces-l.jpg"width=100% alt="image of devlopable surface">
+</div>
+<span  style="color: red;text-align: center;">
+    Note:-Devlopment of surfaces is widely used in sheet metal industries
+</span>
+</section>
+</section>
+<section class="dark-light">
+    <h2 id="curves">Engineering Curves in Engineering Graphics</h2>
+    <p>Engineering curves are special geometric shapes used in engineering drawing to represent paths, motion, and design profiles of mechanical components and structures. These curves are created based on mathematical relationships and geometric constructions, allowing engineers to design accurate shapes for practical applications.</p>
+    <p>Engineering curves are widely used in mechanical engineering, civil engineering, architecture, and product design. They help in designing machine parts such as gears, cams, springs, and structural components. Understanding engineering curves improves precision in graphical representation and enhances visualization skills.</p>
+    <p>There are different types of engineering curves based on their formation and applications. Some curves are generated using circular motion, while others are formed through linear movement or the combination of both. Each type of curve has unique properties that make it suitable for specific engineering applications.</p>
+    <p>Studying engineering curves provides a foundation for advanced design concepts and computer-aided modeling used in modern engineering industries.</p>
+    <h3>Types of Enginerring curves:</h3>
+    <table style="background-color:bisque">
+        <tr>
+            <th>Cycloid</th>
+            <th>Path traced by a point on a rolling circle</th>
+        </tr>
+        <tr>
+            <td>Involue</td>
+            <td>Curve traced by a point on a string unwound from a circle</td>
+        </tr>
+         <tr>
+            <td>Spiral</td>
+            <td>Curve genrated by a point moving around a fixed point with changing radius</td>
+        </tr>
+         <tr>
+            <td>Helix</td>
+            <td>Three-dimensional curve formed by circular notion combined with linear motion</td>
+        </tr>
+         <tr>
+            <td>Parabola</td>
+            <td>Curve formed by a point equidistant form a focus and directrix</td>
+        </tr>
+        <tr>
+            <td>Ellipse</td>
+            <td>Closed curve formed when a plane cuts a con at the angle</td>
+        </tr>
+    </table>
+    <div style="background-color: bisque; border-radius: 8px bisque; text-align: center;">
+        <h3>Image of standard enginerring curve</h3>
+        <img src="https://fhclxb.buaa.edu.cn/fileFHCLXB/journal/article/fhclxb/2025/5/2024-0569-1.jpg"width=100% alt="standard enginerring curve">
+    </div>
+    <span style="color: red;">
+        Note:-Engineering curves are used in gear design, cam mechanisms, and motion analysis
+    </span>
+</section>
+<section class="dark-gray">
+    <h2 id="cad">Computer Aided Design (CAD) in Engineering Graphics</h2>
+     <p>Computer Aided Design (CAD) is the use of computer software to create, modify, analyze, and optimize engineering drawings and models. CAD technology has transformed traditional engineering graphics by enabling faster, more accurate, and more detailed design processes. Engineers and designers use CAD tools to develop two-dimensional drawings and three-dimensional models for various applications.</p>
+     <p>CAD software allows precise measurements, easy modifications, and visualization of complex structures that would be difficult to achieve manually. It improves productivity, reduces human errors, and enhances collaboration among engineers working on large projects. Modern CAD systems also support simulations and analysis, helping engineers evaluate performance before manufacturing.</p>
+     <p>Some commonly used CAD software includes AutoCAD, SolidWorks, CATIA, and Fusion 360. These tools are widely used in mechanical engineering, civil engineering, architecture, product design, and manufacturing industries. Learning CAD is essential for engineers as it bridges the gap between theoretical drawing concepts and real-world industrial applications.</p>
+     <p>The integration of CAD with computer-aided manufacturing (CAM) systems further improves efficiency by enabling direct production from digital designs. As technology continues to evolve, CAD remains a fundamental skill in modern engineering practice.</p>
+     <h3>Popular CAD Software</h3>
+     <table style="background-color: bisque;">
+        <tr>
+            <th>Software</th>
+            <th>Applications</th>
+        </tr>
+        <tr>
+            <td>AutoCad</td>
+            <td>2D drafting and genral enginerring drawing</td>
+        </tr>
+        <tr>
+            <td>SolidWorks</td>
+            <td>Mechanichal design and 3D modelling </td>
+        </tr>
+        <tr>
+            <td>CATIA</td>
+            <td>Aerospace,automotive and complex product design</td>
+        </tr>
+        <tr>
+            <td>Fusion360</td>
+            <td>Product design and manufacturing</td>
+        </tr>
+        <tr>
+            <td>Creo</td>
+            <td>Advanced mechanichal enginerring design</td>
+        </tr>
+     </table>
+     <div style="background-color: bisque; border-radius: 8px solid black; text-align: center;">
+        <h3>Image of CAD software enginerring design</h3>
+        <img src="https://www.3ds.com/assets/invest/2023-01/CAD-Computed-aide-design-Dassault-Systemes.jpg"width="100%" alt="Image of CAD software enginerring design">
+     </div>
+     <div>
+        <video src="graphics2.mp4"controls></video>
+     </div>
+</section>
+<section class="dark-light">
+    <h2 id="application">Applications of Engineering Graphics</h2>
+    <p>Engineering graphics plays a crucial role in various fields of engineering and design by providing a clear and accurate method of visual communication. It is widely used to represent ideas, concepts, and technical details before the actual production or construction process begins. Engineers rely on graphical representation to ensure precision, reduce errors, and improve efficiency in projects.</p>
+    <p>In mechanical engineering, engineering graphics is used to design machine components, tools, and mechanical systems. Detailed drawings help manufacturers understand dimensions, materials, and assembly procedures. In civil engineering and architecture, graphical drawings are essential for planning buildings, bridges, roads, and infrastructure projects. These drawings provide accurate layouts and structural details required for construction.</p>
+    <p>Engineering graphics is also used in product design and manufacturing industries to develop new products, improve existing designs, and optimize production processes. With the integration of computer-aided design (CAD), engineers can simulate models, test performance, and analyze designs before manufacturing. This reduces material waste and saves time and cost.</p>
+    <p>Additionally, engineering graphics is applied in aerospace, automotive, robotics, and electronics industries where precise design and visualization are essential. It helps engineers communicate complex technical information effectively among teams and stakeholders, ensuring successful project execution.</p>
+</section>
+<table title="Fields Where Enginerring Graphics is Applied" style="background-color: bisque; text-align: center;">
+    <tr>
+        <th>Field</th>
+        <th>Application</th>
+    </tr>
+    <tr>
+        <td>Mechanical Engineering</td>
+        <td>Machine design and manufacturing</td>
+    </tr>
+    <tr>
+        <td>Civil Engineering</td>
+        <td>Buildings, bridges, and infrastructure planning</td>
+    </tr>
+    <tr>
+        <td>Architecture </td>
+        <td>Structural and layout design</td>
+    </tr>
+    <tr>
+        <td>Automotive Industry</td>
+        <td>Vehicle design and components</td>
+    </tr>
+    <tr>
+        <td>Aerospace Engineering </td>
+        <td>Aircraft and spacecraft design</td>
+    </tr>
+    <tr>
+        <td>Product Design</td>
+        <td>Consumer product development</td>
+    </tr>
+    <tr>
+        <td>Robotics</td>
+        <td>Mechanism and system design</td>
+    </tr>
+</table>
+<section id="Models">
+    <div class="model-container">
+    <section class="model">
+<h3>Industrial design</h3>
+<img src="https://www.digitalengineering247.com/images/article/Studio_Interface_Shoe_600.jpg" alt="indusrial design">
+    </section>
+     <section class="model">
+<h3>Mechanichal Drawing:</h3>
+<img src="https://5.imimg.com/data5/IL/JJ/NL/SELLER-9941531/mechanical-drawings-service.png" alt="mechanichal drawing">
+    </section>
+    </div>
+    </section>
+    <section class="dark-gray">
+        <h2 id="conclusion">Conclusion</h2>
+        <p>Engineering graphics is a fundamental subject that plays a vital role in the field of engineering by providing a clear and precise method for representing technical ideas and designs. It serves as a bridge between imagination and reality, allowing engineers to visualize complex structures and communicate their concepts effectively before actual production or construction begins</p>
+        <p>Throughout this study, important topics such as drawing instruments, types of lines, projections, development of surfaces, engineering curves, and computer-aided design have been explored. Each of these concepts contributes to building strong visualization skills and technical understanding, which are essential for engineering students and professionals.</p>
+        <p>With the advancement of technology, traditional manual drafting methods are increasingly complemented by modern CAD tools, enabling faster and more accurate design processes. However, the fundamental principles of engineering graphics remain essential for developing problem-solving abilities and spatial reasoning skills.</p>
+        <p>In conclusion, engineering graphics is not only a technical subject but also a creative and practical discipline that supports innovation across various engineering fields. Mastering its concepts helps engineers design efficiently, reduce errors, and contribute effectively to technological development and industrial growth.</p>
+        <div style="color: red;">
+            Note:-Engineering graphics truly acts as the universal language of engineers
+        </div>
+    </section>
+</section>
+    </main>
+    <footer style="background-color: darkblue;color: beige;">
+        <p>&copy; 2026 Enginerring Graphics website 
+                   Created by Satyam Kumar Jha  
+                 All Rights Reserved</p>
+    </footer>
+</body>
+</html>
